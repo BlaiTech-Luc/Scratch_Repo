@@ -1,0 +1,16 @@
+body{
+    background-color: #18cf;
+    color: #fff;
+   
+}
+.content{
+    justify-content: center;
+    align-items: center;
+     text-align: center;
+}
+
+.content input{
+    text-align: center;
+    align-content: center;
+}
+

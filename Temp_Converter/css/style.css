@@ -1,0 +1,78 @@
+body{
+    background-color: hsla(200, 100%, 91%, 0.636);
+}
+.container{
+    width: 400px;
+    height: 550px;
+    margin: auto;
+    margin-top: 100px;
+    padding: 20px;
+    align-content: center;
+    text-align: center;
+    border: 0px solid  black;
+    border-radius: 6px;
+    box-sizing: border-box;
+    box-shadow: 0px 1px 2px 5px hsl(201, 6%, 56%);
+    font-family:Verdana, Tahoma, sans-serif;
+}
+h3{
+    font-size: 1.2rem;
+}
+#numb{
+    width: 330px;
+    height: 30px;
+    text-align: center;
+    font-size: 0.8em;
+    padding: 1px;
+    font-family:Verdana, Tahoma, sans-serif;
+    outline: ivory;
+    border: 0px solid;
+    border-radius: 10px;
+    box-shadow:  0px 1px 2px 0px;
+    margin: 20px;
+}
+#numb:hover{
+    transition: .7s;
+     box-shadow:  1px 1px 3px 1px;
+}
+
+.form{
+    padding: 10px;
+    justify-content: center;
+    text-align: center;
+    font-weight: 500;
+    background-color: hsl(0, 33%, 99%);
+    width: 320px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.form:hover{
+    background-color:  hsla(200, 100%, 91%, 0.636);
+    transition: .7s;
+     box-shadow:  1px 1px 3px 1px ;
+}
+
+button{
+    width: 200px;
+    height: 30px;
+    margin-top: 10px;
+    border: 0px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.2rem;
+    box-shadow:  0px 1px 2px 1px hsla(0, 0%, 0%, 0.585);
+    background: hsl(199, 76%, 73%); 
+    color: #ffffff;
+}
+
+button:hover{
+    background: hsl(199, 78%, 55%);
+    transition: .7s;
+    box-shadow:  1px 1px 3px 2px hsla(0, 0%, 0%, 0.585);
+}
+#result{
+    text-align: center;
+    font-size: 1.2rem;
+    font-family:Verdana, Tahoma, sans-serif;
+    font-weight: 400; 
+}

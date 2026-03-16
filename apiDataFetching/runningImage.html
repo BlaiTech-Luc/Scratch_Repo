@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image in motion</title>
+</head>
+<body>
+    <div class="container">
+        <h3>This is a moving image</h3>
+       <p style="text-align: center">
+         <img src="../Images/ma.jpg" style="position: relative; width: 200px; height: 200px;">
+        </p>
+    </div>
+
+    <script>
+        const cat = document.getElementsByName("img");
+        const angle = Math.PI/2;
+        function animate(time, lastTime){
+            if(lastTime != null){
+                angle += (time - lastTime) * 0.001;
+            }
+            cat.style.top = (Math.sin(angle) * 20)+"px";
+            cat.style.left = (Math.cos(angle) * 200)+"px";
+            requestAnimationFrame(newTime => animate(newTime, time));
+        }
+        requestAnimationFrame(animate);
+    </script>
+</body>
+</html>

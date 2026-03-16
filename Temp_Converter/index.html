@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Convertion</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h3>Temperature Converter</h3>
+    <div class="content">
+        <input type="number" id="numb" placeholder="enter temperature in degree census">
+      
+        <h4>Choose Destination unit</h4>
+
+
+        <div class="form">
+
+       <input type="radio" name="option" id="option_1">    
+        <label for="Census">Kelvin</label>
+        <br>
+        <input type="radio" name="option" id="option_2">
+        <label for="Fahrenheight">Fahrenheight</label>   
+        
+       </div>
+        <div class="convertion">
+            <button onclick="censusToFah_Kal()">Convert</button>
+            <button onclick="revert()" >Resert</button>
+            <p id="result"></p>
+        </div>
+    </div>
+    </div>
+
+    <script src="../js/index.js"></script>
+ 
+</body>
+</html>

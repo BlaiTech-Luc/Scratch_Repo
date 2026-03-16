@@ -1,0 +1,15 @@
+
+body{
+    margin: 30%;
+    /*padding: 20px;*/
+    background-color: #abc0e8;
+}
+
+.box{
+    background-color: #fff;
+    width: 300px;
+    max-height: 500vh;
+    border: 3px solid;
+    box-shadow: 0px 1px 4px rgba(22, 04, 25, 5);
+}
+

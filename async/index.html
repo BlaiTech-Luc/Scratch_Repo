@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async and await in javascript</title>
+</head>
+<body style="background-color: rgb(6, 6, 60);">
+     <p id="yoo" style="color: aliceblue; text-align: center;"></p>
+    <script>
+        // using async functions
+        const yooinput = document.getElementById("yoo");
+        function walkdog(){
+            return new Promise((resolve, reject) => {
+                 
+                const dogwalked = true;
+                setTimeout(() => {
+                    if(dogwalked){
+                        resolve("Well done. You successfully walked the dog home!");
+                    }
+                    else{
+                        reject("Hell shitt. Try another baby!");
+                    }
+                }, 1500);
+            });
+        }
+        function doggystyle(){
+            return new Promise((resolve, reject) =>{
+              const doggy = true;
+              setTimeout(() => {
+                if(doggy){
+                    resolve("You are a bad girl. Walk to Christ and receive full salvation");
+                }
+                else{
+                    reject("God loves you bro/sis, keep on being a good example to our generation");
+                }
+              }, 1500);
+            });
+        }
+        async function combineFunction(){
+            const dogging = await doggystyle();
+            console.log(dogging);
+
+            const walker = await walkdog();
+            yooinput.textContent = walker
+            /*console.log(walker);*/
+        }
+        combineFunction();
+   </script>
+    
+</body>
+</html>

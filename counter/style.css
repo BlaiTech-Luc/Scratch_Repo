@@ -1,0 +1,26 @@
+#countLabel{
+    font-size: 10em;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 46%;
+    text-align: center;
+}
+
+.countLabel{
+    text-align: center;
+}
+
+.button{
+    padding: 10px 30px;
+    text-align: center;
+    background: hsla(195, 62%, 68%, 0.877);
+    border: 0px;
+    color: #ffff;
+    font-size: 1.2em;
+    font-weight: bold;
+    font-family: Helvetica, sans-serif;
+    cursor: pointer;
+}
+.button:hover{
+    background:  hsl(195, 49%, 52%) ;
+}

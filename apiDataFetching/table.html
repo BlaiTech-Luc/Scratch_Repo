@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Some mountains in Africa</title>
+</head>
+<body>
+    <div class="container">
+        <table style="border: 1px solid;">
+            <tr>
+                <th>Name</th>
+                <th>Height</th>
+                <th>Place</th>
+            </tr>
+            <tr>
+                <td id="mountains">Kilimanjaro</td>
+                <td>5895</td>
+                <td>Tanzania</td>
+            </tr>
+        </table>
+    </div>
+
+    <script>
+
+        //This is all arab-nonsense to learn and not be able to implement what you have learned. You are the solution to your problems so try hard to better up your learning methods bro.
+        let array = [
+            {name: []},
+            {height: []},
+            {place: []}
+        ];
+        console.log(array);
+
+        function elementUpdate(){
+            let name = document.getElementById("mountains");
+            if(array[0] == null){
+                alert("Enter a mountain name");
+            }
+            let newName = name.appendChild(document.createTextNode(name));
+            console.log(newName);
+        }
+    </script>
+</body>
+</html>
